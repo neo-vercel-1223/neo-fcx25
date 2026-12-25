@@ -1,6 +1,6 @@
 // Tiny Vercel preview app for fork-collision tests. WHO constant differs per branch.
 const crypto = require('crypto');
-const WHO = 'BASE-MAIN-S1';
+const WHO = 'FORK-O2-SAMEBRANCH';
 const SECRET = 'fcx25-app-secret-v1';
 
 function b64(s) { return Buffer.from(s).toString('base64url'); }
